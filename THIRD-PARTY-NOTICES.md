@@ -1,6 +1,6 @@
-# Open-source software used by Peakcut
+# Open-source software used by Setay Clips
 
-Peakcut is built on the open-source projects below. Each one stays under its own
+Setay Clips is built on the open-source projects below. Each one stays under its own
 licence. Thank you to everyone who works on them.
 
 | Part | Used for | Licence | Where it comes from |
@@ -30,7 +30,7 @@ This software uses libraries from the FFmpeg project under the LGPL v3.
   `win64-lgpl-shared` variant, which is made without any GPL-only or non-free
   parts).
 - You are free to replace the FFmpeg files in that folder with your own build of
-  a compatible version. Peakcut's own licence does not forbid taking it apart for
+  a compatible version. Setay Clips's own licence does not forbid taking it apart for
   the purpose of making such a replacement work.
 
 The FFmpeg build itself contains further open-source libraries (for example
@@ -71,7 +71,7 @@ the MIT licence:
 ## Fonts
 
 Captions use fonts that are already installed with Windows (Arial Black, Segoe UI,
-Impact). No fonts are bundled with Peakcut.
+Impact). No fonts are bundled with Setay Clips.
 
 ## Test material (not part of the installed app)
 

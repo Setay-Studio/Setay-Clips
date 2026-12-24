@@ -15,4 +15,4 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ inputs.version }}
-        run: gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --draft --title "Peakcut $VERSION" --notes "Being prepared."
+        run: gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --draft --title "Setay Clips $VERSION" --notes "Being prepared."
