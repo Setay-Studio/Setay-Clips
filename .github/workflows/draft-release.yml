@@ -1,0 +1,18 @@
+# Starts an empty draft release. The installer is attached to it by hand, then it is published.
+name: Draft a release
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Version, for example 0.2.0
+        required: true
+permissions:
+  contents: write
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ inputs.version }}
+        run: gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" --draft --title "Peakcut $VERSION" --notes "Being prepared."
