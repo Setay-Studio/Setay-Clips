@@ -4,9 +4,11 @@ Setay Clips is a free Windows app that watches your long gameplay recordings, fi
 
 **[Download Setay Clips for Windows](https://github.com/Setay-Studio/Setay-Clips/releases/latest/download/Setay-Clips-Setup.exe)** (about 410 MB)
 
+- Works with recordings of any game, from OBS, Steam, a console or a phone, as normal video files.
 - Works on Windows 11, 64-bit. It has not been tested on Windows 10.
 - Captions are English only for now.
-- Your videos stay on your PC. There is no account. An optional AI feature can send still pictures and the words you said online, and it is off unless you turn it on.
+- Your videos stay on your PC. There is no account, and nothing is uploaded.
+- If you already run your own AI model on your PC (Ollama or LM Studio), you can plug it in to help sort the moments. That is optional.
 - Once a day it looks at this page to see whether a newer version is out. You can switch that off on the home screen.
 
 ## The first time you open it
